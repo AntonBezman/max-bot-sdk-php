@@ -1,0 +1,25 @@
+{
+  "update_type": "message_created",
+  "timestamp": 1715760000,
+  "message": {
+    "sender": {
+      "user_id": 1,
+      "name": "Alice",
+      "username": "alice",
+      "is_bot": false,
+      "last_activity_time": 0
+    },
+    "recipient": {
+      "chat_id": 100,
+      "chat_type": "dialog"
+    },
+    "timestamp": 1715760000,
+    "body": {
+      "mid": "m1",
+      "seq": 1,
+      "text": "Hello",
+      "attachments": null,
+      "markup": null
+    }
+  }
+}

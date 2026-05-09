@@ -1,0 +1,33 @@
+{
+  "update_type": "message_created",
+  "timestamp": 1715760000,
+  "message": {
+    "sender": {
+      "user_id": 1,
+      "name": "Alice",
+      "username": "alice",
+      "is_bot": false,
+      "last_activity_time": 0
+    },
+    "recipient": {
+      "chat_id": 100,
+      "chat_type": "dialog"
+    },
+    "timestamp": 1715760000,
+    "body": {
+      "mid": "m2",
+      "seq": 2,
+      "text": null,
+      "attachments": [
+        {
+          "type": "contact",
+          "payload": {
+            "vcf_info": "BEGIN:VCARD\nVERSION:3.0\nFN:Alice\nTEL:+15550001\nEND:VCARD\n",
+            "tam_info": null
+          }
+        }
+      ],
+      "markup": null
+    }
+  }
+}

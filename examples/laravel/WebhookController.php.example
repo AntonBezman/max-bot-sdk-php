@@ -1,0 +1,44 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * Example Laravel controller — copy to `app/Http/Controllers/MaxWebhookController.php`.
+ *
+ * Route:
+ *   Route::post('/max/webhook', [MaxWebhookController::class, '__invoke']);
+ *
+ * Bind `UpdateRouter` in a service provider (see README) or instantiate with `app(Api::class)`.
+ */
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Illuminate\Http\Response;
+use MaxHub\MaxBot\Api;
+use MaxHub\MaxBot\Webhooks\UpdateRouter;
+use MaxHub\MaxBot\Webhooks\WebhookRequestParser;
+
+final class MaxWebhookController
+{
+    public function __construct(
+        private readonly Api $api,
+        private readonly UpdateRouter $router,
+    ) {}
+
+    public function __invoke(Request $request): Response
+    {
+        // Optional: verify signature when MAX documents headers + algorithm (see config/max-bot.php).
+        $parser = new WebhookRequestParser();
+        /** @var array<string, mixed> $payload */
+        $payload = $request->json()->all();
+        $update = $parser->parseArray($payload);
+
+        // Optional: load bot profile once per worker and attach for reply context helpers.
+        $botInfo = $this->api->getMyInfo();
+
+        $this->router->dispatch($update, $botInfo);
+
+        return response('ok', 200);
+    }
+}
