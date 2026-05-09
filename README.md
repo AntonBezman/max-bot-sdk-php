@@ -1,4 +1,4 @@
-# maxhub/max-bot-sdk-php
+# antonbezman/max-bot-sdk-php
 
 Production-oriented **PHP 8.3+** SDK for the [MAX](https://max.ru) messenger **Bot HTTP API**, ported from the official TypeScript client (`@maxhub/max-bot-api`). It mirrors the same base URL, authentication model, and endpoint layout while using idiomatic PHP: `readonly` DTOs, enums, PSR‑4 layers, Guzzle, optional **Laravel** integration, and a webhook pipeline with middleware-style composition.
 
@@ -27,7 +27,7 @@ Production-oriented **PHP 8.3+** SDK for the [MAX](https://max.ru) messenger **B
 ## Installation
 
 ```bash
-composer require maxhub/max-bot-sdk-php
+composer require antonbezman/max-bot-sdk-php
 ```
 
 Requirements: **PHP ≥ 8.3**, ext-json.
@@ -39,10 +39,10 @@ For Laravel apps you also use Laravel’s HTTP stack or container; this package 
 ```php
 <?php
 
-use MaxHub\MaxBot\Config\ClientConfig;
-use MaxHub\MaxBot\MaxBot;
-use MaxHub\MaxBot\Messages\Buttons;
-use MaxHub\MaxBot\Messages\InlineKeyboard;
+use AntonBezman\MaxBot\Config\ClientConfig;
+use AntonBezman\MaxBot\MaxBot;
+use AntonBezman\MaxBot\Messages\Buttons;
+use AntonBezman\MaxBot\Messages\InlineKeyboard;
 
 $config = new ClientConfig(getenv('MAX_BOT_TOKEN'));
 $api = MaxBot::api($config);
@@ -74,7 +74,7 @@ $api->sendMessageToChat(
 1. Register the provider (e.g. `config/app.php`):
 
    ```php
-   MaxHub\MaxBot\Laravel\MaxBotServiceProvider::class,
+   AntonBezman\MaxBot\Laravel\MaxBotServiceProvider::class,
    ```
 
 2. Publish config:
@@ -93,8 +93,8 @@ $api->sendMessageToChat(
 4. Bind your router once (e.g. `AppServiceProvider`):
 
    ```php
-   $this->app->singleton(\MaxHub\MaxBot\Webhooks\UpdateRouter::class, function ($app) {
-       return (new \MaxHub\MaxBot\Webhooks\UpdateRouter($app->make(\MaxHub\MaxBot\Api::class)))
+   $this->app->singleton(\AntonBezman\MaxBot\Webhooks\UpdateRouter::class, function ($app) {
+       return (new \AntonBezman\MaxBot\Webhooks\UpdateRouter($app->make(\AntonBezman\MaxBot\Api::class)))
            ->onMessage(function ($update, $ctx, $next) {
                $ctx->reply('Hi!');
            });
@@ -111,7 +111,7 @@ MAX uses an **inline keyboard** button with `type: request_contact`. The user ta
 
 ```php
 use App\Models\UserPhone;
-use MaxHub\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Enums\UpdateType;
 
 $router->onContactShared(function ($update, $ctx, $next) {
     $contact = $ctx->contact();
@@ -133,10 +133,10 @@ $router->onContactShared(function ($update, $ctx, $next) {
 ## Long polling (bots without webhooks)
 
 ```php
-use MaxHub\MaxBot\Enums\UpdateType;
-use MaxHub\MaxBot\MaxBot;
-use MaxHub\MaxBot\Polling\LongPolling;
-use MaxHub\MaxBot\Config\ClientConfig;
+use AntonBezman\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\MaxBot;
+use AntonBezman\MaxBot\Polling\LongPolling;
+use AntonBezman\MaxBot\Config\ClientConfig;
 
 $api = MaxBot::api(new ClientConfig(getenv('MAX_BOT_TOKEN')));
 $polling = new LongPolling($api, [UpdateType::MessageCreated, UpdateType::MessageCallback]);
@@ -148,9 +148,9 @@ $polling->run(function ($update) {
 
 ## Error handling
 
-- **`MaxHub\MaxBot\Exceptions\MaxApiException`** — HTTP API error; use `httpStatus()`, `errorCode()`, `description()`.
-- **`MaxHub\MaxBot\Exceptions\InvalidWebhookPayloadException`** — malformed JSON or unknown `update_type` (strict enum); extend `IncomingUpdate` if you need forward compatibility.
-- **`MaxHub\MaxBot\Exceptions\WebhookVerificationException`** — thrown by custom verifiers.
+- **`AntonBezman\MaxBot\Exceptions\MaxApiException`** — HTTP API error; use `httpStatus()`, `errorCode()`, `description()`.
+- **`AntonBezman\MaxBot\Exceptions\InvalidWebhookPayloadException`** — malformed JSON or unknown `update_type` (strict enum); extend `IncomingUpdate` if you need forward compatibility.
+- **`AntonBezman\MaxBot\Exceptions\WebhookVerificationException`** — thrown by custom verifiers.
 
 ## Testing
 

@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Http\Api;
+namespace AntonBezman\MaxBot\Http\Api;
 
-use MaxHub\MaxBot\Exceptions\MaxApiException;
-use MaxHub\MaxBot\Http\BaseApi;
+use AntonBezman\MaxBot\Exceptions\MaxApiException;
+use AntonBezman\MaxBot\Http\BaseApi;
 
 /**
  * Messages API with {@code attachment.not.ready} retry semantics from the TS SDK.

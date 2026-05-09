@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Entities;
+namespace AntonBezman\MaxBot\Entities;
 
 /**
  * Chat participant / bot user.

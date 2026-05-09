@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Contracts;
+namespace AntonBezman\MaxBot\Contracts;
 
 use Psr\Http\Message\ServerRequestInterface;
 

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Laravel;
+namespace AntonBezman\MaxBot\Laravel;
 
 use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Support\ServiceProvider;
-use MaxHub\MaxBot\Api;
-use MaxHub\MaxBot\Client\GuzzleHttpTransporter;
-use MaxHub\MaxBot\Config\ClientConfig;
-use MaxHub\MaxBot\Http\RawApi;
+use AntonBezman\MaxBot\Api;
+use AntonBezman\MaxBot\Client\GuzzleHttpTransporter;
+use AntonBezman\MaxBot\Config\ClientConfig;
+use AntonBezman\MaxBot\Http\RawApi;
 
 /**
  * Registers SDK services with the Laravel container.

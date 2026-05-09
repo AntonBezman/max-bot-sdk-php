@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Polling;
+namespace AntonBezman\MaxBot\Polling;
 
-use MaxHub\MaxBot\Api;
-use MaxHub\MaxBot\Enums\UpdateType;
-use MaxHub\MaxBot\Exceptions\MaxApiException;
-use MaxHub\MaxBot\Updates\IncomingUpdate;
+use AntonBezman\MaxBot\Api;
+use AntonBezman\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Exceptions\MaxApiException;
+use AntonBezman\MaxBot\Updates\IncomingUpdate;
 
 /**
  * Long polling loop over {@see Api::getUpdates}, equivalent to TS {@code Polling} class.

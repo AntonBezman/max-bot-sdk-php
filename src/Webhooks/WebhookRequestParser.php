@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Webhooks;
+namespace AntonBezman\MaxBot\Webhooks;
 
 use JsonException;
-use MaxHub\MaxBot\Exceptions\InvalidWebhookPayloadException;
-use MaxHub\MaxBot\Updates\IncomingUpdate;
+use AntonBezman\MaxBot\Exceptions\InvalidWebhookPayloadException;
+use AntonBezman\MaxBot\Updates\IncomingUpdate;
 use Psr\Http\Message\ServerRequestInterface;
 
 /**

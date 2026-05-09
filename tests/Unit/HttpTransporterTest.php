@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Tests\Unit;
+namespace AntonBezman\MaxBot\Tests\Unit;
 
-use MaxHub\MaxBot\Config\ClientConfig;
-use MaxHub\MaxBot\Client\GuzzleHttpTransporter;
-use MaxHub\MaxBot\Exceptions\MaxApiException;
-use MaxHub\MaxBot\Http\Api\BotsApi;
-use MaxHub\MaxBot\Tests\MockTransporter;
+use AntonBezman\MaxBot\Config\ClientConfig;
+use AntonBezman\MaxBot\Client\GuzzleHttpTransporter;
+use AntonBezman\MaxBot\Exceptions\MaxApiException;
+use AntonBezman\MaxBot\Http\Api\BotsApi;
+use AntonBezman\MaxBot\Tests\MockTransporter;
 use PHPUnit\Framework\TestCase;
 
 final class HttpTransporterTest extends TestCase

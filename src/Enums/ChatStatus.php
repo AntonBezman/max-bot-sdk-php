@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Enums;
+namespace AntonBezman\MaxBot\Enums;
 
 enum ChatStatus: string
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Http\Api;
+namespace AntonBezman\MaxBot\Http\Api;
 
-use MaxHub\MaxBot\Http\BaseApi;
+use AntonBezman\MaxBot\Http\BaseApi;
 
 final class BotsApi extends BaseApi
 {

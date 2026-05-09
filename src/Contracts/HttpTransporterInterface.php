@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Contracts;
+namespace AntonBezman\MaxBot\Contracts;
 
 /**
- * Low-level HTTP abstraction used by {@see \MaxHub\MaxBot\Http\BaseApi}.
+ * Low-level HTTP abstraction used by {@see \AntonBezman\MaxBot\Http\BaseApi}.
  *
  * @phpstan-type PathParams array<string, string|int>
  * @phpstan-type Query array<string, string|int|float|bool|null>

@@ -15,9 +15,9 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
-use MaxHub\MaxBot\Api;
-use MaxHub\MaxBot\Webhooks\UpdateRouter;
-use MaxHub\MaxBot\Webhooks\WebhookRequestParser;
+use AntonBezman\MaxBot\Api;
+use AntonBezman\MaxBot\Webhooks\UpdateRouter;
+use AntonBezman\MaxBot\Webhooks\WebhookRequestParser;
 
 final class MaxWebhookController
 {

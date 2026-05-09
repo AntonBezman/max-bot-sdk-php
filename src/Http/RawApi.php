@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Http;
+namespace AntonBezman\MaxBot\Http;
 
-use MaxHub\MaxBot\Contracts\HttpTransporterInterface;
-use MaxHub\MaxBot\Http\Api\BotsApi;
-use MaxHub\MaxBot\Http\Api\ChatsApi;
-use MaxHub\MaxBot\Http\Api\MessagesApi;
-use MaxHub\MaxBot\Http\Api\SubscriptionsApi;
-use MaxHub\MaxBot\Http\Api\UploadsApi;
+use AntonBezman\MaxBot\Contracts\HttpTransporterInterface;
+use AntonBezman\MaxBot\Http\Api\BotsApi;
+use AntonBezman\MaxBot\Http\Api\ChatsApi;
+use AntonBezman\MaxBot\Http\Api\MessagesApi;
+use AntonBezman\MaxBot\Http\Api\SubscriptionsApi;
+use AntonBezman\MaxBot\Http\Api\UploadsApi;
 
 /**
  * Facade over module APIs (bots, chats, messages, subscriptions, uploads).

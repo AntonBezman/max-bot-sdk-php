@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Webhooks;
+namespace AntonBezman\MaxBot\Webhooks;
 
-use MaxHub\MaxBot\Api;
-use MaxHub\MaxBot\Context\BotContext;
-use MaxHub\MaxBot\Entities\BotInfo;
-use MaxHub\MaxBot\Enums\UpdateType;
-use MaxHub\MaxBot\Middleware\MiddlewareStack;
-use MaxHub\MaxBot\Updates\IncomingUpdate;
+use AntonBezman\MaxBot\Api;
+use AntonBezman\MaxBot\Context\BotContext;
+use AntonBezman\MaxBot\Entities\BotInfo;
+use AntonBezman\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Middleware\MiddlewareStack;
+use AntonBezman\MaxBot\Updates\IncomingUpdate;
 
 /**
  * Opinionated routing layer: register handlers per update kind (middleware-style composition).

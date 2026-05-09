@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Http;
+namespace AntonBezman\MaxBot\Http;
 
 /**
  * Replaces `{placeholder}` segments in API path templates, matching TS {@code buildUrl}.

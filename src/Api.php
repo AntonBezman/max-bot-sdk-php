@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot;
+namespace AntonBezman\MaxBot;
 
-use MaxHub\MaxBot\Entities\BotInfo;
-use MaxHub\MaxBot\Entities\Chat;
-use MaxHub\MaxBot\Entities\Message;
-use MaxHub\MaxBot\Enums\SenderAction;
-use MaxHub\MaxBot\Enums\UpdateType;
-use MaxHub\MaxBot\Http\RawApi;
+use AntonBezman\MaxBot\Entities\BotInfo;
+use AntonBezman\MaxBot\Entities\Chat;
+use AntonBezman\MaxBot\Entities\Message;
+use AntonBezman\MaxBot\Enums\SenderAction;
+use AntonBezman\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Http\RawApi;
 
 /**
  * High-level API mirroring the TypeScript {@code Api} class.

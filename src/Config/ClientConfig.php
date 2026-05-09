@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Config;
+namespace AntonBezman\MaxBot\Config;
 
 /**
  * Immutable client configuration aligned with the TypeScript SDK defaults.

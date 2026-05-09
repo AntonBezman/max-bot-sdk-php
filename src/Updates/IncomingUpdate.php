@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Updates;
+namespace AntonBezman\MaxBot\Updates;
 
-use MaxHub\MaxBot\Entities\Chat;
-use MaxHub\MaxBot\Entities\Message;
-use MaxHub\MaxBot\Entities\User;
-use MaxHub\MaxBot\Enums\UpdateType;
-use MaxHub\MaxBot\Exceptions\InvalidWebhookPayloadException;
+use AntonBezman\MaxBot\Entities\Chat;
+use AntonBezman\MaxBot\Entities\Message;
+use AntonBezman\MaxBot\Entities\User;
+use AntonBezman\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Exceptions\InvalidWebhookPayloadException;
 
 /**
  * Discriminated update DTO with convenience accessors (similar to TS {@code Context} getters).

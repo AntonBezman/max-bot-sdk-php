@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Updates;
+namespace AntonBezman\MaxBot\Updates;
 
-use MaxHub\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Enums\UpdateType;
 
 /**
  * Discriminated update payload delivered by webhooks or GET /updates.

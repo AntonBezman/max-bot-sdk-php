@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Messages;
+namespace AntonBezman\MaxBot\Messages;
 
 /**
  * Button builders (TS {@code core/helpers/buttons.ts}).

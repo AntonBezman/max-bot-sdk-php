@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use MaxHub\MaxBot\Config\ClientConfig;
+use AntonBezman\MaxBot\Config\ClientConfig;
 
 return [
     /*

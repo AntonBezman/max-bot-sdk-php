@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Tests\Unit;
+namespace AntonBezman\MaxBot\Tests\Unit;
 
-use MaxHub\MaxBot\Entities\Message;
-use MaxHub\MaxBot\Support\ContactAttachmentParser;
+use AntonBezman\MaxBot\Entities\Message;
+use AntonBezman\MaxBot\Support\ContactAttachmentParser;
 use PHPUnit\Framework\TestCase;
 
 final class ContactAttachmentParserTest extends TestCase

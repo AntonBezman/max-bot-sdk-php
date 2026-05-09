@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Webhooks;
+namespace AntonBezman\MaxBot\Webhooks;
 
-use MaxHub\MaxBot\Contracts\WebhookSignatureVerifierInterface;
+use AntonBezman\MaxBot\Contracts\WebhookSignatureVerifierInterface;
 use Psr\Http\Message\ServerRequestInterface;
 
 /**

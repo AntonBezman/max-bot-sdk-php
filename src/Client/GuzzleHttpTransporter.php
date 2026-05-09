@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Client;
+namespace AntonBezman\MaxBot\Client;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
 use JsonException;
-use MaxHub\MaxBot\Config\ClientConfig;
-use MaxHub\MaxBot\Contracts\HttpTransporterInterface;
-use MaxHub\MaxBot\Exceptions\MaxException;
-use MaxHub\MaxBot\Http\UrlBuilder;
+use AntonBezman\MaxBot\Config\ClientConfig;
+use AntonBezman\MaxBot\Contracts\HttpTransporterInterface;
+use AntonBezman\MaxBot\Exceptions\MaxException;
+use AntonBezman\MaxBot\Http\UrlBuilder;
 
 /**
  * Guzzle-based {@see HttpTransporterInterface} with Authorization header behavior matching the TS client.

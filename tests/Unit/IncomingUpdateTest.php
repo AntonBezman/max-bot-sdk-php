@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Tests\Unit;
+namespace AntonBezman\MaxBot\Tests\Unit;
 
-use MaxHub\MaxBot\Enums\UpdateType;
-use MaxHub\MaxBot\Exceptions\InvalidWebhookPayloadException;
-use MaxHub\MaxBot\Updates\IncomingUpdate;
+use AntonBezman\MaxBot\Enums\UpdateType;
+use AntonBezman\MaxBot\Exceptions\InvalidWebhookPayloadException;
+use AntonBezman\MaxBot\Updates\IncomingUpdate;
 use PHPUnit\Framework\TestCase;
 
 final class IncomingUpdateTest extends TestCase

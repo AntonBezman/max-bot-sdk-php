@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Entities;
+namespace AntonBezman\MaxBot\Entities;
 
-use MaxHub\MaxBot\Enums\ChatType;
+use AntonBezman\MaxBot\Enums\ChatType;
 
 /**
  * Core message model returned by the API.

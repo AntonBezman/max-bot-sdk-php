@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Support;
+namespace AntonBezman\MaxBot\Support;
 
-use MaxHub\MaxBot\Entities\Message;
-use MaxHub\MaxBot\Entities\User;
+use AntonBezman\MaxBot\Entities\Message;
+use AntonBezman\MaxBot\Entities\User;
 use Sabre\VObject\Reader;
 
 /**

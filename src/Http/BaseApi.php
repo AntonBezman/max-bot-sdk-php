@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Http;
+namespace AntonBezman\MaxBot\Http;
 
-use MaxHub\MaxBot\Contracts\HttpTransporterInterface;
-use MaxHub\MaxBot\Exceptions\MaxApiException;
+use AntonBezman\MaxBot\Contracts\HttpTransporterInterface;
+use AntonBezman\MaxBot\Exceptions\MaxApiException;
 
 /**
  * Mirrors the TypeScript {@code BaseApi}: maps HTTP responses to arrays or throws {@see MaxApiException}.

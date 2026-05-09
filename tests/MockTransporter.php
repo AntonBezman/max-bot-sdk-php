@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Tests;
+namespace AntonBezman\MaxBot\Tests;
 
-use MaxHub\MaxBot\Contracts\HttpTransporterInterface;
+use AntonBezman\MaxBot\Contracts\HttpTransporterInterface;
 
 final class MockTransporter implements HttpTransporterInterface
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Exceptions;
+namespace AntonBezman\MaxBot\Exceptions;
 
 /**
  * Thrown when the MAX HTTP API returns a non-success status or malformed error payload.

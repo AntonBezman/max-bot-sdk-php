@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Exceptions;
+namespace AntonBezman\MaxBot\Exceptions;
 
 /**
  * Raised when a webhook body cannot be decoded or does not match the expected update shape.

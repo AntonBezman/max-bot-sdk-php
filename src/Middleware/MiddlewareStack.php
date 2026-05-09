@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Middleware;
+namespace AntonBezman\MaxBot\Middleware;
 
-use MaxHub\MaxBot\Context\BotContext;
-use MaxHub\MaxBot\Updates\IncomingUpdate;
+use AntonBezman\MaxBot\Context\BotContext;
+use AntonBezman\MaxBot\Updates\IncomingUpdate;
 
 /**
  * Koa-style middleware composer: {@code $handler($update, $ctx, $next)}.

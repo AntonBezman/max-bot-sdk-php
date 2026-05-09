@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Context;
+namespace AntonBezman\MaxBot\Context;
 
 use LogicException;
-use MaxHub\MaxBot\Api;
-use MaxHub\MaxBot\Entities\BotInfo;
-use MaxHub\MaxBot\Entities\Chat;
-use MaxHub\MaxBot\Entities\Message;
-use MaxHub\MaxBot\Entities\User;
-use MaxHub\MaxBot\Support\ContactAttachmentParser;
-use MaxHub\MaxBot\Updates\IncomingUpdate;
+use AntonBezman\MaxBot\Api;
+use AntonBezman\MaxBot\Entities\BotInfo;
+use AntonBezman\MaxBot\Entities\Chat;
+use AntonBezman\MaxBot\Entities\Message;
+use AntonBezman\MaxBot\Entities\User;
+use AntonBezman\MaxBot\Support\ContactAttachmentParser;
+use AntonBezman\MaxBot\Updates\IncomingUpdate;
 
 /**
  * Laravel-friendly context passed into handlers (subset of TS {@code Context} helpers).

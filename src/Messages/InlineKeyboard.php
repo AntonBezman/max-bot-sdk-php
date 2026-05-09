@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MaxHub\MaxBot\Messages;
+namespace AntonBezman\MaxBot\Messages;
 
 /**
  * Inline keyboard attachment for outgoing messages (TS {@code Keyboard.inlineKeyboard}).
